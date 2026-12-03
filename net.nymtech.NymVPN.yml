@@ -18,18 +18,18 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.16.0/nym-vpn_2026.16.0_linux_x64
-        sha256: b2004be5a19da97fed24c65ef8cdad025c6c4bdad6d9f734bff581af5c13ff1d
+        url: https://github.com/nymtech/nym-vpn-client/releases/download/nym-vpn-v2026.17.0/nym-vpn_2026.17.0_linux_x64
+        sha256: 40307ce66df40fe974fcfa33bd256e53fb76e22ebd4e692e70f0dd54e3584806
         only-arches: [x86_64]
         dest-filename: nym-vpn
       - type: file
-        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/5fcfdfdf4ee6110c44fb6c87dcd8995a6ba19d5d/nym-vpn-app/.pkg/flatpak/net.nymtech.NymVPN.metainfo.xml
-        sha256: 05f906fe69d57eb78730cfa9df7acd7e753bc446ddac6de09276c74117990fdc
+        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/7dc1a3ee36740b1392c7a2f6ec4e6e19da94e26a/nym-vpn-app/.pkg/flatpak/net.nymtech.NymVPN.metainfo.xml
+        sha256: 386d4c0b2803e631b21162424014a39c45814fd44b1439bcd9c16313cc6eeb21
       - type: file
-        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/5fcfdfdf4ee6110c44fb6c87dcd8995a6ba19d5d/nym-vpn-app/.pkg/app.desktop
+        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/7dc1a3ee36740b1392c7a2f6ec4e6e19da94e26a/nym-vpn-app/.pkg/app.desktop
         sha256: 143fd3eb05ccc8d714cda55c83221ffe6c5f83d85d5cce8407c188a8e72952d8
       - type: file
-        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/5fcfdfdf4ee6110c44fb6c87dcd8995a6ba19d5d/nym-vpn-app/.pkg/icon.svg
+        url: https://raw.githubusercontent.com/nymtech/nym-vpn-client/7dc1a3ee36740b1392c7a2f6ec4e6e19da94e26a/nym-vpn-app/.pkg/icon.svg
         sha256: 8058039c52c588e38285971c4c37d50fdb8e05e50bbc19d7ffeb89d662a21f1e
     build-commands:
       - install -Dm755 nym-vpn /app/bin/nym-vpn
